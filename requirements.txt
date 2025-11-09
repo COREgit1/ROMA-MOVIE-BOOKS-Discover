@@ -1,0 +1,9 @@
+requests
+python-dotenv
+git+https://github.com/sentient-agi/ROMA.git
+fireworks-ai
+uvicorn
+fastapi
+flask
+markdown
+openai
